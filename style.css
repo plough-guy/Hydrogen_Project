@@ -15,7 +15,22 @@ div{
     text-align: center;
     list-style-position: inside;
 }
-#HydrogenElement{
-    width: 100px;
+.left{
+    position: relative;
+    float: left;
     
+}
+.right_position{
+    position: relative;
+    float: left;
+    width: 65%;
+}
+.left_text{
+    text-align: left;
+}
+#HydrogenElement{
+    width: 25%;
+    position: relative;
+    float: left;
+    margin-right: 10px;
 }
