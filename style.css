@@ -11,7 +11,7 @@ div{
     list-style-position: inside;
 }
 #first_slide{
-    position: relative;
+    font-size: 2vw;
 }
 #hydrogen{
     position: absolute;
