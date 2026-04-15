@@ -1,9 +1,13 @@
 /*All selectors are arranged by alphebetical order*/
-
+/*All selectors are in kebab case*/
+.antique-white-background{
+    background-color: antiquewhite;
+}
 .aqua{
     color: rgb(16, 204, 204);
 }
 body{
+    color: rgb(0, 0, 91);
     font-family: sans-serif;
     font-size: large;
     margin-top: 0px;
@@ -11,9 +15,25 @@ body{
 .body-text{
     font-size: 2vw;
 }
+#collection{
+    background: url("electrolysis.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    height: 100vw;
+}
+#cost{
+    background-image: url("100_dollars.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100%;
+}
 div{
     text-align: center;
     list-style-position: inside;
+}
+#fertilizer{
+    margin-top: 50vw;
 }
 .henry-cavendish{
     grid-row: 3;
@@ -27,7 +47,9 @@ div{
     margin: 0px auto 0px auto;
     font-size: 10vw;
 }
-
+#hydrogen-car{
+    margin-top: 50vw;
+}
 #hydrogen-element{
     width: 100%;
     position: relative;
@@ -43,19 +65,18 @@ div{
     grid-row: 3;
     grid-column: 1;
 }
-.left_text{
+.left-text{
     text-align: left;
 }
 li{
     margin-bottom: 2vw;
 }
-#ocean{
-    width: 100%;
-}
 #origin{
+    background: linear-gradient(to top, rgb(29, 242, 29), rgb(37, 139, 0));
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1.007fr;
     grid-template-rows: auto auto auto;
+    gap: 5px;
 }
 #origin-list{
     grid-row: 2;
@@ -68,6 +89,7 @@ li{
     grid-row: 1;
 }
 #periodic-information{
+    background-color: antiquewhite;
     font-size: 2vw;
     display: grid;
     grid-template: auto auto auto / 30% auto;
@@ -84,10 +106,19 @@ li{
     text-align: center;  
 }
 #pic-of-sky{
-    max-width: 100%;
+    width: 100%;
     margin-top: 0px;
     padding-top: 0px;
     border-top: 0px;
+}
+.pic-text-size{
+    font-size: 2vw;
+}
+#properties{
+    background: radial-gradient(white, skyblue);
+}
+#purification{
+    background: url("membrane.svg");
 }
 .space{
     margin-top: 1000px;
@@ -97,4 +128,10 @@ sub{
 }
 .title{
     font-size: 6vw;
+}
+.photo-width{
+    width: 50%;
+}
+#where-hydrogen-is-found{
+    background-image: url("telescope.jpg");
 }
