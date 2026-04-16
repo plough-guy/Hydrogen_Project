@@ -28,7 +28,7 @@ propertyButton.onclick = function(){
         properties.appendChild(li5);
         
     }
-    if(buttonPress === 2){
+    else if(buttonPress === 2){
         li6.textContent = "Atomic mass: 1.008 amu.";
         li7.textContent = "Melting point: 13.99 k.";
         li8.textContent = "Boiling point: 20.271 k.";
@@ -40,6 +40,7 @@ propertyButton.onclick = function(){
         properties.appendChild(li9);
         properties.appendChild(li10);
     }
-        
-    
+    else{
+        window.open('https://youtu.be/dQw4w9WgXcQ?si=yoc0EeGfxfBv4pqc', '_blank');
+    }   
 }
